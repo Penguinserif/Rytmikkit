@@ -1,2 +1,2 @@
-# Rytmikkit
-Rytmik stuff.
+# rytmik sound library ——
+THIS IS PUBLIC DOMAIN. I DO NOT OWN IT. I AM THE ONLY ONE WHO EXTRACTED THE SOUND LIBRARY, HOWEVER. USE AS YOU WISH.
